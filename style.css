@@ -1,0 +1,102 @@
+/* Font setup */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fdfdfd;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #333;
+  text-align: center;
+}
+
+/* Layout */
+#controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  align-items: center;
+}
+
+#knight-game {
+  display: grid;
+  margin: 0 auto;
+  border: 3px solid #444;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  width: fit-content;
+}
+
+/* Board Cells */
+.cell {
+  width: 60px;
+  height: 60px;
+  border: 1px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  position: relative;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+.cell.light {
+  background-color: #eee;
+}
+
+.cell.dark {
+  background-color: #bbb;
+}
+
+.cell.visited {
+  background-color: #b3e5fc;
+  color: #000;
+  font-weight: bold;
+}
+
+.cell.knight {
+  font-size: 30px;
+  background-color: #4fc3f7;
+}
+
+/* Buttons and Selects */
+button, select {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #4fc3f7;
+  color: #fff;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+button:hover, select:hover {
+  background-color: #039be5;
+}
+
+select {
+  background-color: #81d4fa;
+  color: #000;
+}
+
+#timer {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.cell.solution {
+    background-color: #d1c4e9; /* pastel purple */
+    color: #4a148c;
+    font-weight: bold;
+  }
